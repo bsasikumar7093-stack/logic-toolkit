@@ -1,0 +1,1219 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <meta name="description" content="Free Digital Logic Design tools for students. Solve Boolean expressions, K-Maps, truth tables, encoders, decoders, multiplexers, and number system conversions with DLD Toolkit.">
+    <meta name="keywords" content="DLD Toolkit, LOGIC TOOL KT, Logic Tool KT, DLD tools, Digital Logic Design, Digital Logic Design tools, Digital Logic tools, Digital Electronics, Digital Electronics tools, logic design calculator, logic design tools, Boolean Algebra, Boolean Algebra calculator, Boolean expression simplifier, Boolean simplifier, Boolean logic solver, Boolean equation solver, Boolean expression calculator, K Map, K Map Solver, Karnaugh Map, Karnaugh Map Solver, K Map calculator, 2 variable K Map, 3 variable K Map, 4 variable K Map, 5 variable K Map, Truth Table, Truth Table Generator, Truth Table Solver, Logic Gates, Logic Gate Simulator, AND Gate, OR Gate, NOT Gate, NAND Gate, NOR Gate, XOR Gate, XNOR Gate, Universal Gates, Encoder, Encoder Truth Table, Priority Encoder, Decoder, Decoder Truth Table, Multiplexer, MUX, Multiplexer Solver, Demultiplexer, DEMUX, Half Adder, Full Adder, Half Subtractor, Full Subtractor, Adder Subtractor, Digital Circuit, Digital Circuit Design, Logic Circuit, Logic Circuit Simulator, Combinational Circuit, Sequential Circuit, Number System, Number System Converter, Binary Converter, Decimal Converter, Octal Converter, Hexadecimal Converter, Binary to Decimal, Decimal to Binary, Binary to Octal, Octal to Binary, Binary to Hexadecimal, Hexadecimal to Binary, Gray Code, Gray Code Converter, BCD Code, Excess 3 Code, ASCII Code, 1s Complement, 2s Complement, Digital Logic Calculator, Logic Calculator, DLD Calculator, DLD Solver, DLD Practice, DLD Learning, Digital Logic Learning, Digital Logic Problems, Digital Logic Notes, Digital Logic Questions, Digital Logic Engineering, Engineering Digital Logic, Digital Logic for Students, DLD for Students, Digital Logic Design Online Tools, Free DLD Tools, Free Logic Tools, Online Digital Logic Tools, Online Logic Calculator, Digital Logic Simulator"
+    <meta name="google-site-verification" content="sxbZOd2bSgvlARFBuFU0FI7l_JPpamfXGoKE33Ac3to" />
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Logic Toolkit - Digital Logic Design tools for students"
+    >
+
+    <meta
+        name="theme-color"
+        content="#050a12"
+    >
+
+    <title>Logic Toolkit</title>
+    <link rel="canonical" href="https://logictoolkit.netlify.app/">
+
+    <!-- =========================================================
+         FONT
+    ========================================================== -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =========================================================
+         FONT AWESOME
+    ========================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+
+    <!-- =========================================================
+         STYLESHEET
+    ========================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- =============================================================
+     TOP BAR
+============================================================== -->
+
+<header class="topbar">
+
+    <a
+        href="#home"
+        class="brand"
+    >
+
+        <span class="logo">
+            &lt;/&gt;
+        </span>
+
+        <b>
+            Logic Toolkit
+        </b>
+
+    </a>
+
+
+    <nav>
+
+        <a
+            class="active"
+            href="#home"
+        >
+            Home
+        </a>
+
+        <a href="#tools">
+            Tools
+        </a>
+
+        <a href="#categories">
+            Categories
+        </a>
+
+        <a href="#about">
+            About
+        </a>
+
+        <a href="#favorites">
+            Favorites
+        </a>
+
+    </nav>
+
+
+    <div class="actions">
+
+        <div class="search">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                id="search"
+                type="search"
+                placeholder="Search a tool..."
+                autocomplete="off"
+                spellcheck="false"
+            >
+
+            <kbd>
+                Ctrl K
+            </kbd>
+
+        </div>
+
+
+        <button
+            id="theme"
+            class="icon"
+            title="Toggle theme"
+            aria-label="Toggle theme"
+        >
+
+            <i class="fa-regular fa-sun"></i>
+
+        </button>
+
+
+        <button
+            id="menu"
+            class="icon mobile"
+            title="Menu"
+            aria-label="Open menu"
+        >
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+    </div>
+
+</header>
+
+
+
+<!-- =============================================================
+     MAIN
+============================================================== -->
+
+<main>
+
+
+<!-- =============================================================
+     HOME
+============================================================== -->
+
+<section
+    id="home"
+    class="page active"
+>
+
+    <div class="hero wrap">
+
+        <div class="hero-copy">
+
+            <span class="eyebrow">
+                Where Logic Meets Innovation
+            </span>
+
+
+            <h1>
+                LOGIC
+                <span>
+                    TOOLKIT
+                </span>
+            </h1>
+
+
+            <h2>
+                Calculate. Visualize. Understand.
+            </h2>
+
+
+            <p>
+                A collection of interactive tools for
+                students and very useful for many ones.
+            </p>
+
+
+            <div class="hero-search">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    id="heroSearch"
+                    type="search"
+                    placeholder="Search a tool..."
+                    autocomplete="off"
+                >
+
+                <button
+                    onclick="runSearch()"
+                    aria-label="Search"
+                >
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+
+            <div class="stats">
+
+                <span>
+
+                    <i class="fa-solid fa-cube"></i>
+
+                    16+ Tools
+
+                </span>
+
+
+                <span>
+
+                    <i class="fa-regular fa-circle-check"></i>
+
+                    100% Free
+
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="art">
+
+            <div class="monitor">
+
+                <div class="screen">
+
+                    <strong>
+                        1010
+                        <br>
+                        0101
+                    </strong>
+
+
+                    <div class="gate g1"></div>
+
+                    <div class="gate g2"></div>
+
+                    <div class="wire w1"></div>
+
+                    <div class="wire w2"></div>
+
+
+                    <div class="kmini">
+
+                        01
+                        <br>
+                        10
+                        <br>
+                        11
+
+                    </div>
+
+
+                    <span>
+                        F = A'B + AB
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================================================
+         CATEGORIES
+    ========================================================== -->
+
+    <div class="wrap section">
+
+        <div class="section-head">
+
+            <h3>
+                Explore Categories
+            </h3>
+
+        </div>
+
+
+        <div class="categories">
+
+
+            <button
+                class="category blue"
+                data-cat="number"
+            >
+
+                <i>
+                    101
+                    <br>
+                    010
+                </i>
+
+
+                <div>
+
+                    <b>
+                        Number Systems
+                    </b>
+
+                    <small>
+                        16 Tools
+                    </small>
+
+                    <p>
+                        Conversions, complements,
+                        arithmetic operations,
+                        and digital codes.
+                    </p>
+
+                </div>
+
+
+                <span>
+                    →
+                </span>
+
+            </button>
+
+
+
+            <button
+                class="category purple"
+                data-cat="logic"
+            >
+
+                <i>
+
+                    <i class="fa-solid fa-microchip"></i>
+
+                </i>
+
+
+                <div>
+
+                    <b>
+                        Digital Logic
+                    </b>
+
+                    <small>
+                        7 Tools
+                    </small>
+
+                    <p>
+                        Boolean algebra, K-Map,
+                        truth tables, SOP/POS,
+                        logic gates, decoders and encoders.
+                    </p>
+
+                </div>
+
+
+                <span>
+                    →
+                </span>
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================================================
+         POPULAR TOOLS
+    ========================================================== -->
+
+    <div class="wrap section">
+
+        <div class="section-head">
+
+            <h3>
+                Popular Tools
+            </h3>
+
+            <a href="#tools">
+                View all tools →
+            </a>
+
+        </div>
+
+
+        <div
+            id="popular"
+            class="tool-strip"
+        ></div>
+
+    </div>
+
+
+
+    <!-- =========================================================
+         LEARN SECTION
+    ========================================================== -->
+
+    <div class="wrap learn">
+
+        <div>
+
+            <label>
+                LEARN WHILE YOU SOLVE
+            </label>
+
+
+            <h3>
+                Get step-by-step solutions,
+                visual explanations
+            </h3>
+
+
+            <p>
+                and learn the concepts behind every tool.
+            </p>
+
+
+            <button
+                onclick="location.hash='tools'"
+            >
+                Learn More
+            </button>
+
+        </div>
+
+
+        <div class="steps">
+
+            <div>
+
+                <span>
+                    ①
+                </span>
+
+                <b>
+                    Enter Input
+                </b>
+
+                <small>
+                    Provide the values or expression
+                </small>
+
+            </div>
+
+
+            <em>
+                →
+            </em>
+
+
+            <div>
+
+                <span>
+                    ②
+                </span>
+
+                <b>
+                    Get Solution
+                </b>
+
+                <small>
+                    See the result with
+                    step-by-step steps
+                </small>
+
+            </div>
+
+
+            <em>
+                →
+            </em>
+
+
+            <div>
+
+                <span>
+                    ③
+                </span>
+
+                <b>
+                    Understand
+                </b>
+
+                <small>
+                    Learn the logic behind it
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================================================
+         FEATURES
+    ========================================================== -->
+
+    <div class="wrap features">
+
+        <div>
+
+            <span>
+                ◎
+            </span>
+
+            <b>
+                Accurate Results
+            </b>
+
+            <small>
+                Carefully tested algorithms
+            </small>
+
+        </div>
+
+
+        <div>
+
+            <span>
+                ☷
+            </span>
+
+            <b>
+                Step-by-Step Solution
+            </b>
+
+            <small>
+                Understand every step
+            </small>
+
+        </div>
+
+
+        <div>
+
+            <span>
+                ⟳
+            </span>
+
+            <b>
+                Copy & Reset
+            </b>
+
+            <small>
+                Easy copy or reset
+            </small>
+
+        </div>
+
+
+        <div>
+
+            <span>
+                ▣
+            </span>
+
+            <b>
+                Works Everywhere
+            </b>
+
+            <small>
+                Responsive on all devices
+            </small>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =============================================================
+     ALL TOOLS
+============================================================== -->
+
+<section
+    id="tools"
+    class="page"
+>
+
+    <div class="wrap heading">
+
+        <label>
+            Logic TOOLKIT
+        </label>
+
+
+        <h1>
+            All Tools
+        </h1>
+
+
+        <p>
+            Choose a tool and solve your
+            Digital Logic Design problems quickly.
+        </p>
+
+    </div>
+
+
+    <div class="wrap tool-layout">
+
+
+        <aside>
+
+            <button
+                class="filter active"
+                data-filter="all"
+            >
+                All Tools
+            </button>
+
+
+            <button
+                class="filter"
+                data-filter="number"
+            >
+                Number Systems
+            </button>
+
+
+            <button
+                class="filter"
+                data-filter="logic"
+            >
+                Digital Logic
+            </button>
+
+        </aside>
+
+
+        <div
+            id="toolsGrid"
+            class="grid"
+        ></div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =============================================================
+     CATEGORIES PAGE
+============================================================== -->
+
+<section
+    id="categories"
+    class="page"
+>
+
+    <div class="wrap heading">
+
+        <label>
+            EXPLORE
+        </label>
+
+
+        <h1>
+            Categories
+        </h1>
+
+
+        <p>
+            Every toolkit is organized
+            into two categories.
+        </p>
+
+    </div>
+
+
+    <div class="wrap categories-large">
+
+
+        <button
+            class="large blue"
+            data-cat="number"
+        >
+
+            <i>
+
+                101
+                <br>
+                010
+
+            </i>
+
+
+            <h2>
+                Number Systems
+            </h2>
+
+
+            <b>
+                16 Tools
+            </b>
+
+
+            <p>
+                Decimal, binary, octal and hexadecimal
+                conversions, complements, arithmetic,
+                Gray code, BCD, Excess-3,
+                Octal → Binary and Binary → Octal.
+            </p>
+
+
+            <strong>
+                Open Category →
+            </strong>
+
+        </button>
+
+
+
+        <button
+            class="large purple"
+            data-cat="logic"
+        >
+
+            <i>
+
+                <i class="fa-solid fa-microchip"></i>
+
+            </i>
+
+
+            <h2>
+                Digital Logic
+            </h2>
+
+
+            <b>
+                7 Tools
+            </b>
+
+
+            <p>
+                Boolean simplification,
+                K-Maps, truth tables,
+                SOP/POS, logic gates,
+                decoders and encoders.
+            </p>
+
+
+            <strong>
+                Open Category →
+            </strong>
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =============================================================
+     ABOUT
+============================================================== -->
+
+<section
+    id="about"
+    class="page"
+>
+
+    <div class="wrap about">
+
+        <label>
+            ABOUT
+        </label>
+
+
+        <h1>
+            Logic Toolkit
+        </h1>
+
+
+        <p>
+            Logic Toolkit is a free educational web app
+            designed to help students practice
+            common Digital Logic Design calculations
+            and concepts in one place.
+        </p>
+
+
+        <div class="about-grid">
+
+            <div>
+
+                ⚡
+
+                <h3>
+                    Fast
+                </h3>
+
+                <p>
+                    Instant browser calculations.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                🛡
+
+                <h3>
+                    Private
+                </h3>
+
+                <p>
+                    Your inputs stay in your browser.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                ⌁
+
+                <h3>
+                    Responsive
+                </h3>
+
+                <p>
+                    Mobile, tablet and desktop.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =============================================================
+     FAVORITES
+============================================================== -->
+
+<section
+    id="favorites"
+    class="page"
+>
+
+    <div class="wrap heading">
+
+        <label>
+            YOUR TOOLS
+        </label>
+
+
+        <h1>
+            Favorites
+        </h1>
+
+
+        <p>
+            Your starred tools appear here.
+        </p>
+
+    </div>
+
+
+    <div
+        class="wrap grid"
+        id="favoritesGrid"
+    ></div>
+
+</section>
+
+
+
+<!-- =============================================================
+     WORKSPACE
+============================================================== -->
+
+<section
+    id="workspace"
+    class="page"
+>
+
+    <div class="wrap workspace">
+
+
+        <!-- BACK -->
+
+        <button
+            id="back"
+            class="back"
+        >
+
+            ←
+
+            Back to tools
+
+        </button>
+
+
+        <!-- TOOL TITLE -->
+
+        <div class="ws-title">
+
+            <div
+                id="wsIcon"
+                class="ws-icon"
+            ></div>
+
+
+            <div>
+
+                <label id="wsCat"></label>
+
+                <h1 id="wsName"></h1>
+
+                <p id="wsDesc"></p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- WORKSPACE -->
+
+        <div class="workspace-grid">
+
+
+            <!-- INPUT -->
+
+            <div
+                class="panel"
+                id="inputPanel"
+            ></div>
+
+
+            <!-- RESULT -->
+
+            <div class="panel">
+
+                <div class="panel-head">
+
+                    <span>
+                        Result
+                    </span>
+
+
+                    <button id="copy">
+                        Copy
+                    </button>
+
+                </div>
+
+
+                <!-- MAIN RESULT -->
+
+                <div
+                    id="result"
+                    class="result"
+                >
+                    Enter a value and calculate.
+                </div>
+
+
+                <!-- =================================================
+                     K-MAP VISUALIZATION AREA
+
+                     The updated app.js will use this area
+                     when the K-Map Solver is selected.
+                ================================================== -->
+
+                <div
+                    id="kmapVisual"
+                    class="kmap-visual"
+                ></div>
+
+
+                <!-- =================================================
+                     K-MAP ANALYSIS AREA
+                ================================================== -->
+
+                <div
+                    id="kmapAnalysis"
+                    class="kmap-analysis"
+                ></div>
+
+
+                <!-- =================================================
+                     STEP-BY-STEP SOLUTION
+                ================================================== -->
+
+                <div
+                    id="steps"
+                    class="steps-result"
+                ></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+
+<!-- =============================================================
+     FOOTER
+============================================================== -->
+
+<footer>
+
+    <div class="wrap foot">
+
+
+        <div>
+
+            <a
+                class="brand"
+                href="#home"
+            >
+
+                <span class="logo">
+                    &lt;/&gt;
+                </span>
+
+
+                <b>
+                    Logic Toolkit
+                </b>
+
+            </a>
+
+
+            <p>
+                Your all-in-one companion
+                for Digital Logic tools.
+            </p>
+
+        </div>
+
+
+
+        <div>
+
+            <b>
+                Quick Links
+            </b>
+
+
+            <a href="#home">
+                Home
+            </a>
+
+
+            <a href="#tools">
+                Tools
+            </a>
+
+
+            <a href="#categories">
+                Categories
+            </a>
+
+
+            <a href="#about">
+                About
+            </a>
+
+        </div>
+
+
+
+        <div>
+
+            <b>
+                Categories
+            </b>
+
+
+            <a href="#tools">
+                Number Systems
+            </a>
+
+
+            <a href="#tools">
+                Digital Logic
+            </a>
+
+        </div>
+
+
+
+        <div>
+
+            <b>
+                Connect
+            </b>
+
+
+            <a href="tel:+917093687955">
+                +91 7093687955
+            </a>
+
+
+            <a href="mailto:bsasikumar7093@gmail.com">
+                Email: bsasikumar7093@gmail.com
+            </a>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="wrap foot-bottom">
+
+        <span>
+
+            ©
+
+            <span id="year"></span>
+
+            Logic Toolkit.
+            All rights reserved.
+
+        </span>
+
+
+        <span>
+
+            Thank you for visiting our site
+
+            <b>
+                ♥
+            </b>
+
+        </span>
+
+    </div>
+
+</footer>
+
+
+
+<!-- =============================================================
+     TOAST
+============================================================== -->
+
+<div id="toast"></div>
+
+
+
+<!-- =============================================================
+     JAVASCRIPT
+============================================================== -->
+
+<script src="app.js"></script>
+
+
+</body>
+
+</html>
